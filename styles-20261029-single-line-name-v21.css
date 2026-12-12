@@ -5395,3 +5395,74 @@ main > section.section,
     line-height:1.09;
   }
 }
+
+/* Academic typography refinement — local fonts, restrained hierarchy. */
+:root{
+  --academic-sans:"Segoe UI",Arial,sans-serif;
+  --academic-serif:Georgia,"Times New Roman",serif;
+}
+body{
+  font-family:var(--academic-sans);
+  font-weight:400;
+  font-feature-settings:normal;
+  letter-spacing:normal;
+}
+button,input,select,textarea{font-family:var(--academic-sans)}
+#home.hero h1{
+  font-family:var(--academic-serif);
+  font-weight:400;
+  font-size:clamp(1.35rem,3.65vw,4.3rem);
+  font-size:clamp(1.35rem,8.1cqw,4.3rem);
+  line-height:1.15;
+  letter-spacing:-.025em;
+  white-space:nowrap;
+  text-wrap:nowrap;
+}
+.hero h2{font-weight:500;letter-spacing:normal;line-height:1.4}
+.head h3,.section-title,
+#publications .research-plans-intro h4,
+#about .education-heading h4{
+  font-family:var(--academic-serif);
+  font-weight:400;
+  letter-spacing:-.018em;
+  line-height:1.22;
+}
+.head h3,.section-title{font-size:clamp(1.85rem,3.1vw,2.7rem)}
+#contact .contact-intro .section-title{
+  font-family:var(--academic-serif);
+  font-weight:400;
+  letter-spacing:-.018em;
+  line-height:1.23;
+  font-size:clamp(1.8rem,3.1vw,2.7rem);
+}
+.card h4,#publications .research-card h4,#publications .research-plan-heading h4,
+#projects .featured-dmath h4,.modal h2,.modal h3{
+  font-weight:600;
+  letter-spacing:normal;
+  line-height:1.4;
+}
+#projects .featured-dmath h4{font-family:var(--academic-serif);font-weight:400;line-height:1.2}
+.brand,.btn,.nav-links a,.mobile-menu a,
+.nav-links a.active,.mobile-menu a.active,
+.nav-links a.nav-home.active,.nav-links a.nav-home:not(.active),
+.mobile-menu a.nav-home:not(.active){font-weight:600;letter-spacing:normal}
+.hero .eyebrow,.section .eyebrow,.card .kicker,.status,.research-label,
+#publications .research-plans-eyebrow,#publications .research-plan-domain,
+#publications .research-plan-label,#publications .research-plan-status,
+#about .education-heading>div>span,.research-identity-label,
+#experience .experience-modern-label,.award-type{font-weight:600;letter-spacing:.055em}
+.tag,.area,#skills .areas .area,#skills .subsection .areas .area{font-weight:500;letter-spacing:normal}
+.stat strong{font-weight:600;letter-spacing:-.02em}
+.hero p,.intro-copy p,.research-summary p,.research-abstract p,
+#publications .research-plan-narrative p,.card p,.head p{
+  text-align:left!important;
+  letter-spacing:normal;
+  line-height:1.7;
+}
+.book-cover strong{font-family:var(--academic-serif);font-weight:400;letter-spacing:.015em}
+@media(max-width:760px){
+  #home.hero h1{font-size:clamp(1.35rem,7.8cqw,3.7rem)}
+}
+@media(max-width:540px){
+  #home.hero h1{font-size:clamp(1.2rem,7.7cqw,3rem)}
+}

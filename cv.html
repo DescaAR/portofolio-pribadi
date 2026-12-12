@@ -254,6 +254,15 @@
   .actions{width:100%}
 }
 
+
+/* Web CV typography only: preserve printed CV layout. */
+@media screen{
+ body{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:normal;font-weight:400}
+ .header h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.018em;line-height:1.2}
+ .brand,.btn,.headline,.sub,.status,.item h3{font-weight:600;letter-spacing:normal}
+ .section h2{letter-spacing:.055em;font-weight:600}
+ .item p,.summary{text-align:left;line-height:1.65}
+}
 </style>
 <script>window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
